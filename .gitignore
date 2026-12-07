@@ -1,0 +1,23 @@
+# Environment & API secrets
+.env
+.env.*
+
+# Virtual environment
+.venv/
+venv/
+
+# Personal trade journal & local data
+trade_journal.csv
+*.csv
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Streamlit local cache/secrets
+.streamlit/secrets.toml
+
+# Editor / OS clutter
+.vscode/
+.DS_Store
